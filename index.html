@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101316">
+  <title>ARCANE // Expediente 020</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <div class="scanline" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="topline"><span>ARCHIVE DIVISION / PILTOVER</span><span>RESTRICTED ACCESS <i></i></span></div>
+  <main class="shell">
+    <header class="masthead">
+      <a class="brand" href="#" aria-label="Arcane expediente">
+        <span class="brand-mark">A<span>·</span></span>
+        <span><b>THE ARCANE FILES</b><small>UNOFFICIAL PERSONAL ARCHIVE</small></span>
+      </a>
+      <div class="top-meta"><span>FILE Nº <b>020- za</b></span><span>SEASON ONE ONLY</span></div>
+    </header>
+
+    <section id="welcome-screen" class="screen welcome-screen">
+      <div class="hero-art">
+        <div class="art-overlay"></div>
+        <div class="art-label art-label-left"><span>ZONE 01</span><b>ZAUN</b><small>THE UNDERCITY</small></div>
+        <div class="art-label art-label-right"><span>ZONE 02</span><b>PILTOVER</b><small>THE CITY OF PROGRESS</small></div>
+        <div class="art-stamp">CLASSIFIED<br><strong>ARCANE</strong><br>RECORDS</div>
+        <div class="art-caption">A CITY DIVIDED. A STORY CONNECTED.</div>
+      </div>
+      <div class="welcome-grid">
+        <div class="welcome-copy">
+          <p class="eyebrow"><span class="tiny-square"></span> PERSONAL TRANSMISSION / FROM FREDY</p>
+          <h1>THE<br><em>ARCANE</em><br>TRIAL<span class="title-dot">.</span></h1>
+          <p class="intro">Hola, Lisbeth.<br>En este gran y sitio web hecho por mi (yo) y chatgpt (mi amigo) vas a encontrar distintas preguntas jiji</p>
+          <p class="warning"><span class="warning-icon">!</span><span><b>AVISO IMPORTANTE</b><br>ACORDATE que si llegas a sacar menos de 15 respuestas correctas, habran consecuencias.</span></p>
+          <button id="start-btn" class="primary-btn"><span>ABRIR EXPEDIENTE</span><b>↗</b></button>
+          <div class="welcome-foot"><span>20 PREGUNTAS</span><span>·</span><span>4 OPCIONES</span><span>·</span><span>0 PIEDAD</span></div>
+        </div>
+        <aside class="side-note">
+          <div class="note-head"><span>NOTA DEL ARCHIVISTA</span><span>F.A.</span></div>
+          <div class="note-rule"></div>
+          <p>Se ha autorizado el acceso a este archivo con fines de evaluación amistosa.</p>
+          <p class="scribble">No hagas trampa, papita.</p>
+          <div class="note-bottom"><span>AUTHORIZED BY</span><b>FREDY</b></div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="quiz-screen" class="screen quiz-screen hidden">
+      <div class="quiz-top">
+        <div><p class="eyebrow">ARCHIVE / KNOWLEDGE CHECK</p><h2>INTERROGATORIO<span>.</span></h2></div>
+        <div class="live-status"><i></i> RECORDING IN PROGRESS</div>
+      </div>
+      <div class="progress-panel">
+        <div class="progress-label"><span id="question-count">EXPEDIENTE 01 / 20</span><span id="progress-percent">05%</span></div>
+        <div class="progress-track"><div id="progress-fill"></div></div>
+        <div class="progress-bottom"><span>ZAUN <b>———</b> PILTOVER</span><span id="score-live">ACIERTOS: 0</span></div>
+      </div>
+      <div class="question-layout">
+        <aside class="question-aside">
+          <div class="file-icon">A<span>·</span></div>
+          <p class="eyebrow">EVIDENCE LOG</p>
+          <div class="aside-line"></div>
+          <p class="aside-copy">Analiza el registro. Selecciona la respuesta que consideres correcta.</p>
+          <div class="aside-bottom"><span>SUBJECT</span><b>LISBETH</b><span>STATUS: <i>UNDER REVIEW</i></span></div>
+        </aside>
+        <div class="question-card">
+          <div class="question-card-top"><span id="question-tag">ARCHIVE ENTRY / 001</span><span>● LIVE</span></div>
+          <h3 id="question-text">Cargando pregunta...</h3>
+          <div id="answers" class="answers"></div>
+          <div id="feedback" class="feedback hidden" aria-live="polite"></div>
+          <div class="question-card-foot"><span>CHOOSE CAREFULLY</span><span>F.A. // 2026</span></div>
+        </div>
+      </div>
+      <div class="quiz-bottom"><span>THIS ARCHIVE CONTAINS SPOILER-FREE SEASON ONE MATERIAL</span><span id="streak-label">RACHA: 0</span></div>
+    </section>
+
+    <section id="results-screen" class="screen results-screen hidden">
+      <div class="result-header"><p class="eyebrow">ARCHIVE CLOSED / FINAL REPORT</p><h2>VEREDICTO<span>.</span></h2><p id="result-flavor" class="result-flavor">THE ARCHIVE HAS SPOKEN.</p></div>
+      <div class="result-hero">
+        <div class="result-seal"><span>ARCANE</span><b id="result-score">00</b><small>/ 20</small></div>
+        <div class="result-copy"><p class="eyebrow">CLASSIFICATION ASSIGNED</p><h3 id="result-rank">CIUDADANA PERDIDA DE ZAUN</h3><p id="result-comment">Jiji muy poquitas</p><div class="result-meter"><div id="result-meter-fill"></div></div><span id="result-percent">0% DE PRECISIÓN</span></div>
+      </div>
+      <div id="consequence-box" class="consequence hidden"><b>⚠ CONSECUENCIAS ACTIVADAS</b><span>El archivista ha determinado que necesitas volver a ver Arcane. Qué tragedia.</span></div>
+      <div class="dedication"><span class="eyebrow">A PERSONAL NOTE FROM FREDY</span><p>Gracias por ver Arcane, con eso viste mi serie animada favorita y ahora ya te puedo hacer chistes o contas cosas en base a esa serie, te amo mucho</p></div>
+      <div id="perfect-surprise" class="perfect-surprise hidden"><div class="surprise-symbol">✦</div><div><span>ULTRA RARE RECORD / 20 OF 20</span><h3>ARCHIVISTA SUPREMA</h3><p>Ok, Lisbeth. Esto ya es sospechoso. ¿Te aprendiste la serie de memoria o qué? Fredy está oficialmente impresionado. JASJKJSJASJ.</p><b>PERFECT RUN CONFIRMED</b></div></div>
+      <div class="secret-message"><span>UNLOCKED MESSAGE / PRIVATE</span><p id="secret-text">Papita, gracias por aceptar mi gran sugenencia de ver Arcane, una serie que significa tanto para mí. Ahora tenemos un montón de personajes, historias y referencias que podemos compartir. Y aunque te haya molestado durante todo este examen, espero que sepas que me hace muy feliz poder compartir estas cositas contigo. Te amo muchísimo reina mia. ♡</p></div>
+      <div class="result-actions"><button id="restart-btn" class="primary-btn"><span>VOLVER A EMPEZAR</span><b>↻</b></button><span>END OF FILE // FREDY</span></div>
+    </section>
+  </main>
+  <footer class="site-footer"><span>AN UNOFFICIAL FAN-MADE EXPERIENCE</span><span>MADE WITH QUESTIONABLE AMOUNTS OF AFFECTION BY FREDY © 2026</span></footer>
+  <script src="js/questions.js"></script>
+  <script src="js/quiz.js"></script>
+</body>
+</html>
